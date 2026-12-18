@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "快捷文本模板库",
+  "version": "1.0.0",
+  "description": "在标注页面实时插入格式化问题描述",
+  "permissions": ["storage", "clipboardWrite"],
+  "host_permissions": [
+    "https://www.skyvendorise.com/*",
+    "*://*.skyvendorise.com/*",
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.skyvendorise.com/*",
+        "*://*.skyvendorise.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
